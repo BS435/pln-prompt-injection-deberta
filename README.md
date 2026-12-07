@@ -4,8 +4,6 @@ Proyecto Final de Procesamiento de Lenguaje Natural · Universidad Autónoma de 
 
 **Integrantes:** Karol Valentina Canul Chacon · Marco Santiago Canche May · Mario Irabien Rodríguez · Brandon Emmanuel Suárez Balam
 
-**Repositorio:** _[liga del repositorio]_
-
 Analizamos, reproducimos y evaluamos un modelo público de Hugging Face, **sin entrenarlo ni ajustarlo**:
 [`protectai/deberta-v3-base-prompt-injection-v2`](https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2),
 un clasificador binario (`SAFE` / `INJECTION`) para detectar *prompt injection*. La pregunta que guía el trabajo es si
