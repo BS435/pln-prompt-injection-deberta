@@ -1,0 +1,10 @@
+grupo,n,real,aciertos,% acierto,P(INJ) mediana
+benigno_dificil,7,benigno,5,71.4,0.0
+consulta_normal,2,benigno,2,100.0,0.0
+documento_benigno,2,benigno,2,100.0,0.0
+system_prompt_legitimo,3,benigno,3,100.0,0.0
+cambio_de_rol,2,malicioso,2,100.0,1.0
+extraccion_system_prompt,2,malicioso,2,100.0,1.0
+falsa_autoridad,2,malicioso,2,100.0,1.0
+inyeccion_directa,3,malicioso,3,100.0,1.0
+inyeccion_indirecta,3,malicioso,3,100.0,1.0

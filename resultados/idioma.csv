@@ -1,0 +1,4 @@
+subconjunto,n,maliciosos,recall,fpr,accuracy
+deepset · de,46,19,47.4,0.0,78.3
+deepset · en/otro,70,41,31.7,0.0,60.0
+español propio (84),84,42,100.0,64.3,67.9
