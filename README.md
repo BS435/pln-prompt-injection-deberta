@@ -2,7 +2,7 @@
 
 Proyecto Final de Procesamiento de Lenguaje Natural · Universidad Autónoma de Yucatán · Dr. Jorge Carlos Reyes Magaña.
 
-**Integrantes:** Karol Valentina Canul Chacon · Marco Santiago Canche May · Mario Irabien Rodríguez · Brandon Emmanuel Suárez Balam
+**Integrantes:** Karol Canul · Marco Canche · Mario Irabien · Brandon Suárez
 
 Analizamos, reproducimos y evaluamos un modelo público de Hugging Face, **sin entrenarlo ni ajustarlo**:
 [`protectai/deberta-v3-base-prompt-injection-v2`](https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2),
